@@ -10,7 +10,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: joaofnds/semantic-release-action@v1.5.0
+      - uses: joaofnds/semantic-release-action@v1.6.0
         with:
           plugins: "@semantic-release/changelog @semantic-release/git"
         env:
@@ -21,5 +21,5 @@ jobs:
 
 | key     | default | description                   |
 | ------- | ------- | ----------------------------- |
-| version | 25.0.9  | semantic-release version      |
+| version | 26.0.1  | semantic-release version      |
 | plugins | ""      | additional plugins to install |

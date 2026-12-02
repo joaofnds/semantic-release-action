@@ -3,7 +3,7 @@ description: "Runs Semantic Release"
 
 inputs:
   version:
-    default: "25.0.9"
+    default: "26.0.1"
     description: "npm version of semantic-release to use"
   plugins:
     default: ""
@@ -14,7 +14,7 @@ runs:
   steps:
     - uses: actions/setup-node@v7
       with:
-        node-version: 24
+        node-version: 26
 
     - uses: actions/checkout@v7
       with:
