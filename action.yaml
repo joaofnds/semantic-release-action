@@ -22,6 +22,10 @@ runs:
 
     - run: "npm i -g semantic-release@${{ inputs.version }} ${{ inputs.plugins }}"
       shell: bash
+      env:
+        GITHUB_TOKEN: ""
+        GH_TOKEN: ""
+        NPM_TOKEN: ""
 
     - run: "npx semantic-release"
       shell: bash
